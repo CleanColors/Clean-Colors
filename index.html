@@ -76,6 +76,7 @@
        El ID de Google Analytics vive en UN SOLO lugar: el archivo analytics.js
        Mientras ahí diga G-XXXXXXXXXX, la medición está apagada y no se carga nada. -->
   <script defer src="analytics.js"></script>
+  <script defer src="jingle.js"></script>
 
   <style>
     /* Botones del nav alineados a la base del logo */
@@ -221,6 +222,22 @@ nav.cc-scrolled{background:rgba(10,30,48,.94)!important;box-shadow:0 8px 26px rg
 .svc-card .price-val{transition:color .2s}
 .svc-card:hover .price-val{color:var(--blue-dark)}
 .promo:hover{box-shadow:0 16px 42px rgba(0,201,174,.14)!important}
+/* Promos por WhatsApp: banner a todo lo ancho de la rejilla (oct-2026) */
+.promo-wa{grid-column:1/-1;display:grid;grid-template-columns:1.35fr 1fr;gap:2.2rem;align-items:center}
+.promo-wa:hover{box-shadow:0 16px 42px rgba(37,211,102,.18)!important}
+.wa-chat{background:#0B141A;border-radius:18px;overflow:hidden;border:1px solid rgba(37,211,102,.35);box-shadow:0 18px 40px rgba(0,0,0,.35)}
+.wa-chat-head{display:flex;align-items:center;gap:.55rem;background:#1F2C33;color:#E9EDEF;font-weight:700;font-size:.9rem;padding:.8rem 1.1rem}
+.wa-dot{width:10px;height:10px;border-radius:50%;background:#25D366;display:inline-block}
+.wa-chat-body{padding:1.1rem;display:flex;flex-direction:column;gap:.6rem}
+.wa-bubble{align-self:flex-end;background:#005C4B;color:#fff;font-family:'Syne',sans-serif;font-weight:800;font-size:1.35rem;letter-spacing:1px;padding:.55rem 1rem;border-radius:12px 12px 3px 12px}
+.wa-bubble.wa-in{align-self:flex-start;background:#202C33;font-family:inherit;font-weight:500;font-size:.9rem;letter-spacing:0;border-radius:12px 12px 12px 3px}
+.wa-ticks{font-size:.75rem;color:#53BDEB;margin-left:.3rem;letter-spacing:-2px}
+.wa-promos-btn{display:flex;justify-content:center;align-items:center;margin:0 1.1rem 1.1rem;background:#25D366;color:#0A1E30;padding:.85rem 1.2rem;border-radius:50px;font-weight:800;font-size:1rem;text-decoration:none;text-align:center;box-shadow:0 0 0 0 rgba(37,211,102,.55);animation:waPulse 2.4s ease-out infinite;transition:transform .2s}
+.wa-promos-btn:hover{transform:translateY(-2px)}
+@keyframes waPulse{0%{box-shadow:0 0 0 0 rgba(37,211,102,.55)}70%{box-shadow:0 0 0 14px rgba(37,211,102,0)}100%{box-shadow:0 0 0 0 rgba(37,211,102,0)}}
+@media (max-width:860px){.promo-wa{grid-template-columns:1fr;gap:1.4rem}}
+@media (max-width:480px){.promo-wa .promo-pill{font-size:.85rem!important;letter-spacing:1px!important}}
+@media (prefers-reduced-motion: reduce){.wa-promos-btn{animation:none}}
 .testi{overflow:hidden}
 .testi::before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;z-index:1;
   background:linear-gradient(180deg,var(--cc-a1,#5CC8EE),var(--cc-a2,#00C9AE));transform:scaleY(0);transform-origin:top;transition:transform .4s ease}
@@ -596,13 +613,24 @@ nav.cc-scrolled{background:rgba(10,30,48,.94)!important;box-shadow:0 8px 26px rg
       <div class="promo-note">Válido en tienda · Santa María la Ribera · Vigente hasta nuevo aviso.</div>
       <div class="promo-links" style="display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.1rem;"><a href="https://instagram.com/clean_colors_lavanderia" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:.4rem;background:#E1306C;color:#fff;padding:.6rem 1.2rem;border-radius:50px;font-weight:700;font-size:.85rem;text-decoration:none;">Etiquétanos en Instagram</a><a href="https://www.facebook.com/p/Clean-Colors-Lavander%C3%ADa-de-Autoservicio-61575397217774/" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:.4rem;background:#1877F2;color:#fff;padding:.6rem 1.2rem;border-radius:50px;font-weight:700;font-size:.85rem;text-decoration:none;">Etiquétanos en Facebook</a></div>
     </div>
-    <div class="promo" style="display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;border:2px dashed rgba(92,200,238,.3);">
-      <div style="font-size:2.5rem;margin-bottom:1rem;"><svg class="cc-ico cc-ico-inline" viewBox="0 0 96 96" fill="none" aria-hidden="true"><g stroke-width="5.4" stroke-linecap="round" stroke-linejoin="round"><rect x="26" y="10" width="36" height="76" rx="11" fill="var(--i3,#00C9AE)" fill-opacity=".22"/><rect x="26" y="10" width="36" height="76" rx="11" stroke="var(--i1,#0A1E30)"/><path d="M39 21h10M39 74h10" stroke="var(--i2,#1277A8)"/><path d="M72 34a18 18 0 0 1 0 28M83 26a30 30 0 0 1 0 44" stroke="var(--i3,#00C9AE)"/></g></svg> </div>
-      <h3 class="promo-title">Recibe promos antes que nadie</h3>
-      <p class="promo-desc" style="margin-bottom:1.5rem;">Mándanos un WhatsApp con la palabra <strong style="color:#fff;">PROMOS</strong> y te avisamos primero de cada oferta y novedad de Clean Colors.</p>
-      <a href="https://wa.me/525516570653" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:.5rem;background:#25D366;color:#fff;padding:.7rem 1.5rem;border-radius:50px;font-weight:700;font-size:.9rem;text-decoration:none;">
-        <svg class="cc-ico cc-ico-inline" viewBox="0 0 96 96" fill="none" aria-hidden="true"><g stroke-width="5.4" stroke-linecap="round" stroke-linejoin="round"><path d="M48 14a34 34 0 0 0-29 52l-5 20 21-5A34 34 0 1 0 48 14z" fill="var(--i3,#00C9AE)" fill-opacity=".22"/><path d="M48 14a34 34 0 0 0-29 52l-5 20 21-5A34 34 0 1 0 48 14z" stroke="var(--i1,#0A1E30)"/><path d="M38 38c0 13 9 22 22 22 3 0 5-2 5-5l-6-4-4 4c-5-2-8-5-10-10l4-4-4-6c-3 0-7 1-7 3z" stroke="var(--i3,#00C9AE)"/></g></svg> Avísenme de las promos
-      </a>
+    <!-- PROMOS POR WHATSAPP · banner a todo lo ancho · copy alineado con el post de redes de octubre 2026 -->
+    <div class="promo promo-wa" style="border:1.5px solid rgba(37,211,102,.55);background:linear-gradient(120deg,rgba(37,211,102,.16) 0%,rgba(255,255,255,.04) 60%,rgba(37,211,102,.08) 100%);">
+      <div class="wa-txt">
+        <div class="promo-top" style="flex-wrap:wrap;">
+          <span class="promo-icon"><svg class="cc-ico" viewBox="0 0 96 96" fill="none" aria-hidden="true"><g stroke-width="5.4" stroke-linecap="round" stroke-linejoin="round"><path d="M48 14a34 34 0 0 0-29 52l-5 20 21-5A34 34 0 1 0 48 14z" fill="#25D366" fill-opacity=".22"/><path d="M48 14a34 34 0 0 0-29 52l-5 20 21-5A34 34 0 1 0 48 14z" stroke="#0A1E30" stroke-width="4.2"/><path d="M38 38c0 13 9 22 22 22 3 0 5-2 5-5l-6-4-4 4c-5-2-8-5-10-10l4-4-4-6c-3 0-7 1-7 3z" stroke="#25D366" stroke-width="4.2"/></g></svg></span>
+          <span class="promo-pill" style="background:#25D366;color:#0A1E30;font-size:1.05rem;padding:.55rem 1.3rem;letter-spacing:1.5px;font-weight:800;border-radius:50px;">ENTÉRATE ANTES QUE NADIE</span>
+        </div>
+        <h3 class="promo-title" style="font-size:clamp(1.35rem,2.6vw,1.9rem);line-height:1.2;">¿Te enteras de las promos cuando ya pasaron?</h3>
+        <p class="promo-desc" style="font-size:1rem;">Mándanos un WhatsApp con la palabra <strong style="color:#fff;">PROMOS</strong> al <strong style="color:#fff;">55 1657 0653</strong> y te avisamos de cada promoción antes que nadie, directo en tu celular. Sin tener que estar revisando redes.</p>
+        <div class="promo-note" style="font-size:.85rem;color:rgba(255,255,255,.6);">Así de fácil: guardas el número, escribes PROMOS y listo.</div>
+      </div>
+      <div class="wa-chat" aria-hidden="true">
+        <div class="wa-chat-head"><span class="wa-dot"></span>Clean Colors · 55 1657 0653</div>
+        <div class="wa-chat-body">
+          <div class="wa-bubble">PROMOS <span class="wa-ticks">✓✓</span></div>
+        </div>
+        <a class="wa-promos-btn" href="https://wa.me/525516570653?text=PROMOS" target="_blank" rel="noopener">Mándanos «PROMOS» por WhatsApp →</a>
+      </div>
     </div>
   </div>
 </section>
