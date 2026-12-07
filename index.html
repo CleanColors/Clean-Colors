@@ -238,6 +238,25 @@ nav.cc-scrolled{background:rgba(10,30,48,.94)!important;box-shadow:0 8px 26px rg
 @media (max-width:860px){.promo-wa{grid-template-columns:1fr;gap:1.4rem}}
 @media (max-width:480px){.promo-wa .promo-pill{font-size:.85rem!important;letter-spacing:1px!important}}
 @media (prefers-reduced-motion: reduce){.wa-promos-btn{animation:none}}
+/* Campaña «Precios 2027» (nov-2026 → ene-2027): aviso en Servicios + banner de la recarga de diciembre */
+.aviso-2027{max-width:1200px;margin:0 auto 2rem;padding:1.4rem 1.6rem;border-radius:22px;background:linear-gradient(135deg,#FFF6DD 0%,#FFFFFF 75%);border:1.5px solid rgba(255,198,62,.75);box-shadow:0 10px 30px rgba(10,30,48,.07)}
+.aviso-2027-top{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem 1rem}
+.aviso-2027-pill{background:#FFC63E;color:#0A1E30;font-weight:800;letter-spacing:1.2px;font-size:.8rem;padding:.4rem 1rem;border-radius:50px;text-transform:uppercase}
+.aviso-2027-h{font-family:var(--font-head);font-weight:800;color:var(--navy);font-size:clamp(1.05rem,2.2vw,1.3rem)}
+.aviso-2027-txt{margin:.7rem 0 0;color:var(--navy);font-size:.95rem;line-height:1.6}
+.aviso-2027 details{margin-top:.9rem}
+.aviso-2027 summary{cursor:pointer;font-weight:800;color:var(--blue-dark);list-style:none;display:inline-block}
+.aviso-2027 summary::-webkit-details-marker{display:none}
+.aviso-2027 summary::after{content:" \25BE"}
+.aviso-2027 details[open] summary::after{content:" \25B4"}
+.aviso-2027-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1rem;margin-top:1rem}
+.aviso-2027-col{background:#fff;border-radius:14px;padding:.8rem 1.1rem;border:1px solid rgba(10,30,48,.08)}
+.aviso-2027-col h4{margin:0 0 .3rem;font-family:var(--font-head);font-size:.95rem;color:var(--navy)}
+.aviso-2027-link{display:inline-block;margin-top:1rem;font-weight:700;color:var(--blue-dark);text-decoration:none}
+.aviso-2027-link:hover{text-decoration:underline}
+.promo-dic{grid-column:1/-1}
+.promo-dic:hover{box-shadow:0 16px 42px rgba(255,198,62,.16)!important}
+.deal-gold{color:#FFC63E}
 .testi{overflow:hidden}
 .testi::before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;z-index:1;
   background:linear-gradient(180deg,var(--cc-a1,#5CC8EE),var(--cc-a2,#00C9AE));transform:scaleY(0);transform-origin:top;transition:transform .4s ease}
@@ -423,6 +442,39 @@ nav.cc-scrolled{background:rgba(10,30,48,.94)!important;box-shadow:0 8px 26px rg
     <h2 class="s-title">Servicios <em>pensados</em><br>para ti</h2>
     <p class="s-desc">Desde lavar tu ropa a tu propio ritmo hasta dejárnosla por completo. Tenemos la solución perfecta para cada necesidad.</p>
   </div>
+
+  <!-- AVISO PRECIOS 2027 · campaña «Precios 2027» · se publica con el lanzamiento y se retira el 1-ene-2027 (versión de enero) -->
+  <div class="aviso-2027">
+    <div class="aviso-2027-top"><span class="aviso-2027-pill">Te avisamos con tiempo</span><span class="aviso-2027-h">Nuevos precios a partir del 1 de enero de 2027</span></div>
+    <p class="aviso-2027-txt">Hasta el 31 de diciembre de 2026, los precios de abajo siguen igual. Edredones, planchado y Encargo Xpress no cambian.</p>
+    <details>
+      <summary>Ver los precios a partir del 1 de enero</summary>
+      <div class="aviso-2027-grid">
+        <div class="aviso-2027-col"><h4>Autoservicio</h4>
+          <div class="price-row"><span>Lavadora MEDIANA</span><span class="price-val">$75</span></div>
+          <div class="price-row"><span>Secadora MEDIANA</span><span class="price-val">$75</span></div>
+          <div class="price-row"><span>Lavadora GRANDE</span><span class="price-val">$140</span></div>
+          <div class="price-row"><span>Secadora GRANDE</span><span class="price-val">$140</span></div>
+          <div class="price-row"><span>+ Detergente (70ml)</span><span class="price-val">$8</span></div>
+          <div class="price-row"><span>+ Suavizante (50ml)</span><span class="price-val">$7</span></div>
+          <div class="price-row"><span>+ Quitamanchas</span><span class="price-val">$8</span></div>
+        </div>
+        <div class="aviso-2027-col"><h4>Lavado por encargo</h4>
+          <div class="price-row"><span>Por Kg (mín. 5 Kg)</span><span class="price-val">$35/kg</span></div>
+          <div class="price-row"><span>Encargo Xpress (3 hrs)</span><span class="price-val">+$60</span></div>
+          <div class="price-row"><span>Planchado por pieza</span><span class="price-val">$18</span></div>
+          <div class="price-row"><span>Planchado por docena</span><span class="price-val">$200</span></div>
+        </div>
+        <div class="aviso-2027-col"><h4>Edredones &amp; Cobertores</h4>
+          <div class="price-row"><span>Individual</span><span class="price-val">$95</span></div>
+          <div class="price-row"><span>Matrimonial</span><span class="price-val">$115</span></div>
+          <div class="price-row"><span>Queen Size</span><span class="price-val">$140</span></div>
+          <div class="price-row"><span>King Size</span><span class="price-val">$165</span></div>
+        </div>
+      </div>
+    </details>
+    <a class="aviso-2027-link" href="#promociones">¿Quieres pagar menos? Recarga $300 o más en diciembre y en enero lavas y secas de regalo &rarr;</a>
+  </div>
   <div class="services-grid">
 
     <!-- AUTOSERVICIO -->
@@ -562,6 +614,23 @@ nav.cc-scrolled{background:rgba(10,30,48,.94)!important;box-shadow:0 8px 26px rg
     <h2 class="s-title s-title-white">Promociones <em style="color:var(--blue-light)">increíbles</em><br>para ti</h2>
   </div>
   <div class="promos-grid">
+    <!-- RECARGA DE DICIEMBRE · campaña «Precios 2027» · recargas del 1 al 31-dic-2026; el 1-ene se sustituye por «Tu regalo de enero» -->
+    <div class="promo promo-dic" style="border:1.5px solid rgba(255,198,62,.65);background:linear-gradient(150deg,rgba(255,198,62,.14) 0%,rgba(255,255,255,.04) 70%);">
+      <div class="promo-top" style="flex-wrap:wrap;">
+        <span class="promo-icon"><svg class="cc-ico" viewBox="0 0 96 96" fill="none" aria-hidden="true"><g stroke-width="5.4" stroke-linecap="round" stroke-linejoin="round"><rect x="12" y="20" width="72" height="64" rx="10" fill="url(#gr)"/>
+<rect x="12" y="20" width="72" height="64" rx="10" stroke="#0A1E30" stroke-width="4.2"/>
+<path d="M12 38h72" stroke="#1277A8" stroke-width="4.2"/>
+<path d="M32 12v14M64 12v14" stroke="#1277A8" stroke-width="4.2"/>
+<path d="M34 60l9 9 19-21" stroke="url(#gt)" stroke-width="4.2"/></g></svg></span>
+        <span class="promo-pill" style="background:#FFC63E;color:#0A1E30;font-size:1.05rem;padding:.55rem 1.3rem;letter-spacing:1.5px;font-weight:800;border-radius:50px;">SÓLO EN DICIEMBRE</span>
+      </div>
+      <h3 class="promo-title" style="font-size:clamp(1.25rem,2.4vw,1.7rem);line-height:1.25;">Recarga $300 o más y en enero lavas y secas de regalo</h3>
+      <p class="promo-desc">Por cada recarga de <strong style="color:#fff;">$300 o más</strong> a tu Tarjeta Clean Colors entre el 1 y el 31 de diciembre, en enero te regalamos <strong style="color:#fff;">una lavadora y una secadora MEDIANAS, con detergente y suavizante</strong>. Además, tu recarga lleva el cashback de siempre: 10%, o 15% si recargas miércoles o jueves.</p>
+      <div class="promo-deal deal-gold">Lavada + secada de regalo</div>
+      <div class="promo-hr"></div>
+      <div class="promo-note">Una lavada y una secada por cada recarga de $300 o más entre el 1 y el 31 de diciembre de 2026 (una por recarga, sin importar el monto) · El regalo se canjea de lunes a jueves, del 4 al 28 de enero de 2027 · Exclusivo con Tarjeta Clean Colors · Recargas en múltiplos de $100 · El saldo no es canjeable por efectivo.</div>
+      <div class="promo-links" style="margin-top:1.1rem;"><a href="lealtad.html" style="display:inline-flex;align-items:center;gap:.4rem;background:rgba(255,198,62,.15);color:#FFC63E;border:1px solid rgba(255,198,62,.4);padding:.6rem 1.2rem;border-radius:50px;font-weight:700;font-size:.85rem;text-decoration:none;">¿No tienes tarjeta? Así funciona &rarr;</a></div>
+    </div>
     <!-- PROMO AGOSTO: 15% de cashback (miércoles y jueves) -->
     <div class="promo" style="border:1.5px solid rgba(0,201,174,.5);background:linear-gradient(150deg,rgba(0,201,174,.10) 0%,rgba(255,255,255,.04) 70%);">
       <div class="promo-top" style="flex-wrap:wrap;">
